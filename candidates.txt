@@ -1,0 +1,51 @@
+ANCHOR|The TODO from 2019 is load-bearing: delete it and three services, two cron jobs, and the founder's confidence fail together.
+01|The payment webhook has no idempotency key, so every retry charges again; our best customer paid for one mug nine times.
+02|Prices go through parseInt, so $19.99 becomes $19 and $0.99 becomes free; finance calls it a loyalty program.
+03|Our unique index is on (email, created_at), so one user registered 300 times; the pitch deck counts registrations as users: 300,000 of them.
+04|Half our timestamps are seconds and half are milliseconds, so orders arrive from 1970 and the year 55000; the reports average them.
+05|Offset pagination on a table with inserts every second shows the same post four times; engagement is up 300%.
+06|The welcome email sends before the welcomed flag is set, so it fires on every login; our most loyal user has 900 welcomes.
+07|The cache key is the literal string data for every user, so the homepage shows whoever logged in last their cart, orders, and name.
+08|Deleted users still get charged monthly because soft-delete only hides them from the admin panel; churn is just a CSS class.
+09|The retry loop retries declined payments instantly with no backoff, so one declined card becomes 400 declined cards before lunch.
+10|The rate limiter counts per server and we run 30 servers, so the real limit is 30 times whatever the docs promise.
+11|CI is green because the test step is echo ok; coverage reports 100% of the echo.
+12|git blame on the payment code says Not Committed Yet: production is running someone's unsaved editor buffer.
+13|The migration named fix_typo drops the users table; we keep it because renaming it would take another migration.
+14|Prod reads .env.example, so the database password is changeme and the API key is your-key-here; the example runs the company.
+15|git stash list has 60 entries and one of them is the outage fix, labeled wip; archaeology is our incident process.
+16|Our only documentation is a console.log saying here3 that has been in prod since March; it is also our most reliable monitoring.
+17|400 commits are named fix, one is named fix fix fix, and HEAD is please work; it did, and nobody knows which fix did it.
+18|The admin panel is protected by display:none on its link; the route is wide open and the CSS is our entire security team.
+19|We hash passwords with MD5 and the salt is the word salt; the breach postmortem wrote itself.
+20|The API returns 200 with an error in the body, so the frontend toasts Success over every failed payment.
+21|The queue worker crashes on one poison message, restarts, and reads it again; it has died 80,000 times on the same welcome email.
+22|The backup job backs up the backup folder, so the disk is 94% copies of copies; the database itself has never been in one.
+23|The cron meant to run monthly runs every minute; it has sent 43,200 monthly reports and finance reads every one.
+24|Logs rotate every hour, so every incident investigation starts the same way: the evidence has been rotated.
+25|Every image is base64 in a TEXT column, so the user table is 9GB and the backup takes longer than the outage it protects against.
+26|The logo is resized on every request with no cache; it has been resized 2 million times and is our hardest-working employee.
+27|The homepage fires 4,000 queries, one per product, one per user, and roughly one per pixel; the database calls it a denial of service.
+28|Every deploy overwrites .env with the example file, so prod has run on your-api-key-here for a year; it works because nothing checks.
+29|The test suite only passes on Tuesdays: a fixture uses today's date and the snapshot was recorded on a Tuesday; CI has a weekly personality.
+30|The error page is the most polished page on the site; it has its own design system and the homepage borrows from it.
+31|Checkout works only if you click twice: the first click warms the cache and the second click is the product.
+32|Our AI feature is ai_engine.py, 400 lines of if statements returning maybe with a hardcoded confidence of 0.99.
+33|Uploads accept any file renamed to .png; our profile pictures include two shell scripts and a PDF of someone's tax return.
+34|Anyone can register as admin because the uniqueness check is case-sensitive and the real admin is Admin; support tickets now have two bosses.
+35|The leaderboard sorts in place and mutates the array, so refreshing reshuffles the rankings; first place is a slot machine.
+36|The delete-account button deletes only its own row in the UI state; accounts are forever and the button is temporary.
+37|The config has 12 flags, 11 do nothing, and the one that works is misspelled in prod only; we document the misspelling.
+38|Payment errors land in an empty catch block, so failed charges look successful and refunds arrive as a surprise party.
+39|Did-you-mean suggests from a hardcoded list of three words; it has corrected shoes to soup since launch.
+40|The coming-soon page has a working checkout and the actual product page 404s; all revenue comes from the placeholder.
+41|The env check compares against production but prod sets prod, so the debug toolbar has been our most reliable feature for a year.
+42|The health check returns a hardcoded 200, so the status page stayed green through the outage, the rollback, and the postmortem.
+43|Money is a float, so invoices total 0.30000000000004 and accounting rounds it to close enough.
+44|The password field lowercases and trims, so Correct Horse and correcthorse are the same password; entropy was a phase.
+45|The unsubscribe link unsubscribes whoever clicks it in the test email; the mailing list is shrinking from the inside.
+46|Timestamps are strings in three formats, so latest order sorts December before January; support calls it time travel.
+47|The container restarts on every crash with no limit; uptime is measured in restarts and we are at 40,000.
+48|We delete the lockfile to fix CI, so every build installs a slightly different app; reproducibility is a rumor.
+V1|Our unique index is on (email, created_at), so one user registered 300 times; the pitch deck counts our 1,000 users as 300,000.
+V2|The unique index is on (email, created_at): one user registered 300 times, and the pitch deck counts our 1,000 users as 300,000.
